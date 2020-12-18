@@ -57,5 +57,16 @@ node genToken.js
 - <code>PMPERMIT_MUTETIME</code> - How many seconds an user get muted if he is spamming. Default is 30 Minutes (1800 Secs)
 - <code>SESSION</code> - That JSON you grabbed before by running <code>genToken.js</code>
 - <code>YT_DATA_API_KEY</code> - Youtube DATA API Key you grabbed before from GCP
+
+#### **5. _It needed a Cron Job (> 30 mins) to keep the server alive. Follow these steps_** 👇
+- Open <code>https://cron-job.org</code> its free
+- Tap Sign Up and Complete the Signup
+- After that tap <code>cronjobs</code> in navigation header & tap <code>Create Cron Job</code>
+- Give your heroku application url
+- Schedule it in every 15 minutes
+- Everything rest will be default
+- Tap <code>Create Cronjob</code> to create a cron job
+
 <br><br>
+
 ### You will not get any error if you follow these steps correctly. However if you encountered any error you can do a message at [T Projects](http://telegram.dog/t_projects) on Telegram.
