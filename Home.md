@@ -2,3 +2,4 @@
 
 ### Pages :
 - [Deploy with Heroku](https://github.com/TheWhatsBot/WhatsBot/wiki/Deploy-with-Heroku)
+- [Deploy in VPS or Locally](https://github.com/TheWhatsBot/WhatsBot/wiki/Deploy-in-VPS)
