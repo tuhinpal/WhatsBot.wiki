@@ -4,7 +4,7 @@
 - Heroku account
 - MongoDB
 - YouTube Data API Key
-- A Terminal (GCP \ Local \ Repl)
+- A Terminal to generate the Session (Local \ Repl)
 
 ### Deploy :
 
