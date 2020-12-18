@@ -1,10 +1,9 @@
-## Deploy Whatsbot with heroku is very simple. It is fully comptible with Heroku
+## Deploy Whatsbot in is very simple.
 
 ### Requirements :
 - VPS with SSH
 - MongoDB
 - YouTube Data API Key
-- A Terminal (Gitpod \ GCP \ Local)
 
 ### Deploy :
 
@@ -25,13 +24,13 @@
 - Now you will see an url containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> with Your Previously chosen password (If you used any special character in password you have to url encode the password)
 - You need this MongoDB url to deploy Whatsbot
 
-#### **3. _Now you need a Youtube Data API Key, Follow these steps_** 👇
+#### **2. _Now you need a Youtube Data API Key, Follow these steps_** 👇
 - Open <code>https://console.cloud.google.com/</code> & create a project
 - Go to <code>Apis & Services</code> and search <code>Youtube Data Api</code> you will found <code>YouTube Data API v3</code> select that and enable that
 - Now again go to <code>Apis & Services</code> click <code>Credentials</code> and click <code>CREATE CREDENTIALS</code> & select <code>API Key</code>
 - An API Key will be displayed Copy That it will need while you deploy Whatsbot
 
-#### **4. _Now Everything is ready you can Deploy it, Follow these steps_** 👇
+#### **3. _Now Everything is ready you can Deploy it, Follow these steps_** 👇
 - Require NodeJS and NPM
 - Clone the Repo
 ```
@@ -47,7 +46,7 @@ cd WhatsBot
 ```
 npm install
 ```
-- Run genToken.js and scan the QR using your Phone's Whatsapp Web and copy the output after a successful try
+- Run <code>genToken.js</code> and scan the QR using your Phone's Whatsapp Web and copy the output after a successful try
 ```
 node genToken.js
 ```
@@ -57,7 +56,28 @@ nano session.json
 
 // paste and crtl + o to save
 ```
-- 
+- Open <code>config.js</code> and add the values
+```
+nano config.js
+
+// pmpermit_enabled - "true" or "false"
+// mongodb_url - paste the MongoDB url
+// pmpermit_mutetime - In seconds
+// yt_data_api_key - YT Data Api key
+// default_tr_lang - Default translation language
+
+crtl + o to save
+```
+
+- Start the server (Development)
+```
+npm start
+```
+- Start the server (Using ForeverJS)
+```
+npm install forever -g
+forever start main.js
+```
 
 <br><br>
 
