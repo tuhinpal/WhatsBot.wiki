@@ -8,7 +8,7 @@
 
 ### Deploy :
 
-**1.** _You Have to create a whatsapp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code> , You can follow these steps also_ 👇
+**1. _You Have to create a whatsapp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code> , You can follow these steps also_** 👇
 
 - Tap this button 👇<br>
 [![Gitpod](https://img.shields.io/badge/open--it--on-Gitpod-blue?logo=gitpod)](https://gitpod.io/#https://github.com/TheWhatsBot/WhatsBot)
@@ -22,7 +22,7 @@ node genToken.js
 - You will see a QR code, scan this QR code from your phone.
 - After you successfully do that you will got a JSON output. Copy that it will be needed while you deploy.
 
-**2.** _Now you need a MongoDB, You can create it for free. Follow these steps_ 👇
+**2. _Now you need a MongoDB, You can create it for free. Follow these steps_** 👇
 
 - Open <code>https://cloud.mongodb.com</code>
 - Tap the <code>Sign Up</code> Button
@@ -39,6 +39,12 @@ node genToken.js
 - Now you will see an url containing <code>mongodb+srv://</code> Copy that and replace <code><password></code> to Your Previously chosen password (If you used any special character in password you have to url encode the password)
 - You need this MongoDB url to deploy Whatsbot
 
-**3.** _Now you need a Youtube Data API Key, Follow these steps_ 👇
--
+**3. _Now you need a Youtube Data API Key, Follow these steps_** 👇
+- Open <code>https://console.cloud.google.com/</code> & create a project
+- Go to <code>Apis & Services</code> and search <code>Youtube Data Api</code> you will found <code>YouTube Data API v3</code> select that and enable that
+- Now again go to <code>Apis & Services</code> tap <code>Credentials</code> and tap <code>CREATE CREDENTIALS</code> & select <code>API Key</code>
+- An API Key will be displayed Copy That it will need while you deploy Whatsbot
+
+**4. _Now Everything is ready you can Deploy it, Follow these steps_** 👇
+
 
