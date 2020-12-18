@@ -1,7 +1,7 @@
-## Deploy Whatsbot in VPS is very simple.
+## Deploy Whatsbot in VPS or Local Machine is very simple.
 
 ### Requirements :
-- VPS with SSH
+- VPS with SSH or Local Machine
 - MongoDB
 - YouTube Data API Key
 
