@@ -50,7 +50,7 @@ node genToken.js
 
 #### **4. _Now Everything is ready you can Deploy it, Follow these steps_** 👇
 
-- click this button 👇<br>
+- Click this button 👇<br>
 [![Deploy with Heroku](https://www.herokucdn.com/deploy/button.svg "Deploy with Heroku")](https://heroku.com/deploy?template=https://github.com/TheWhatsBot/WhatsBot "Deploy with Heroku")
 - Give an APP Name
 - Select the server according to your MongoDB server's Location, It will Speed Up Database intensive works
@@ -63,7 +63,7 @@ node genToken.js
 
 #### **5. _It needed a Cron Job (> 30 mins) to keep the server alive. Follow these steps_** 👇
 - Open <code>https://cron-job.org</code> its free
-- click Sign Up and Complete the Signup
+- Click Sign Up and Complete the Signup
 - After that click <code>cronjobs</code> in navigation header & click <code>Create Cron Job</code>
 - Give your heroku application url
 - Schedule it in every 15 minutes
