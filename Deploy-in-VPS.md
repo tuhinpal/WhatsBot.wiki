@@ -1,4 +1,4 @@
-## Deploy Whatsbot in is very simple.
+## Deploy Whatsbot in VPS is very simple.
 
 ### Requirements :
 - VPS with SSH
