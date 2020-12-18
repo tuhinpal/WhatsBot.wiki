@@ -50,7 +50,7 @@ npm install
 ```
 node genToken.js
 ```
-- Create a file called <code>session.json</code> and paste the code
+- Create a file called <code>session.json</code> and paste the JSON output 
 ```
 nano session.json
 
