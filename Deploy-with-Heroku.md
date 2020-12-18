@@ -4,17 +4,20 @@
 - Heroku account
 - MongoDB
 - YouTube Data API Key
-- A Terminal (Gitpod \ GCP \ Local)
+- A Terminal (GCP \ Local \ Repl)
 
 ### Deploy :
 
 #### **1. _You Have to create a whatsapp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code> , You can follow these steps also_** 👇
 
-- Click this button 👇<br>
-[![Gitpod](https://img.shields.io/badge/open--it--on-Gitpod-blue?logo=gitpod)](https://gitpod.io/#https://github.com/TheWhatsBot/WhatsBot)
-- After that when Terminal appeared run these commands<br>
+- Open it in any SSH terminal and run the following codes
+
 
 ```
+git clone https://github.com/TheWhatsBot/WhatsBot.git
+
+cd WhatsBot
+
 npm install
 
 node genToken.js
