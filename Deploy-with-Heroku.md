@@ -48,7 +48,7 @@ node genToken.js
 #### **4. _Now Everything is ready you can Deploy it, Follow these steps_** 👇
 
 - click this button 👇<br>
-[![Deploy with Heroku](https://www.herokucdn.com/deploy/button.svg "Deploy with Heroku")](https://heroku.com/deploy?template=https://github.com/https://github.com/TheWhatsBot/WhatsBot "Deploy with Heroku")
+[![Deploy with Heroku](https://www.herokucdn.com/deploy/button.svg "Deploy with Heroku")](https://heroku.com/deploy?template=https://github.com/TheWhatsBot/WhatsBot "Deploy with Heroku")
 - Give an APP Name
 - Select the server according to your MongoDB server's Location, It will Speed Up Database intensive works
 - <code>DEFAULT_TR_LANG</code> - It is the default translation language for Translator Module. Default Value is <code>en</code>
