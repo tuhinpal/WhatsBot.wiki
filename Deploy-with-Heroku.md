@@ -19,7 +19,7 @@ npm install
 
 node genToken.js
 ```
-- You will see a QR code, scan this QR code from your phone.
+- You will see a QR code, scan this QR code from your Phone's Whatsapp Web QR scanner.
 - After you successfully do that you will got a JSON output. Copy that it will be needed while you deploy.
 
 **2. _Now you need a MongoDB, You can create it for free. Follow these steps_** 👇
@@ -36,7 +36,7 @@ node genToken.js
 - Tap <code>Database Access</code> in Sidebar & Tap <code>Add New Database User</code>
 - Now in Password Authentication Method type an Username and a Password and tap <code>Add User</code>
 - Tap <code>Clusters</code> in Sidebar & Tap <code>connect</code> & Select <code>Connect your application</code>
-- Now you will see an url containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> to Your Previously chosen password (If you used any special character in password you have to url encode the password)
+- Now you will see an url containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> with Your Previously chosen password (If you used any special character in password you have to url encode the password)
 - You need this MongoDB url to deploy Whatsbot
 
 **3. _Now you need a Youtube Data API Key, Follow these steps_** 👇
