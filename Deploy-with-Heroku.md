@@ -1,7 +1,7 @@
 ## Deploy Whatsbot with heroku is very simple. It is fully comptible with Heroku
 
 ### Watch this tutorial on Youtube 
-![https://youtu.be/PMFXWV2TD-0](https://img.shields.io/badge/Watch%20it%20on%20youtube-red?logo=copy&style=for-the-badge)
+[![Watch it on Youtube](https://img.shields.io/badge/Watch%20it%20on%20youtube-red?logo=copy&style=for-the-badge "Watch it on Youtube")](https://youtu.be/PMFXWV2TD-0 "Watch it on Youtube")
 
 ### Requirements :
 - Heroku account
