@@ -13,7 +13,7 @@
 
 #### **1. _You Have to create a whatsapp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code> , You can follow these steps also_** 👇
 
-- Open it in any SSH terminal and run the following codes
+- Open it in any terminal (NodeJS and Npm) and run the following codes
 
 
 ```
