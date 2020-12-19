@@ -1,5 +1,8 @@
 ## Deploy Whatsbot with heroku is very simple. It is fully comptible with Heroku
 
+### Watch this tutorial on Youtube 
+![https://youtu.be/PMFXWV2TD-0](https://img.shields.io/badge/Watch%20it%20on%20youtube-red?logo=copy&style=for-the-badge)
+
 ### Requirements :
 - Heroku account
 - MongoDB
@@ -28,7 +31,7 @@ node genToken.js
 #### **2. _Now you need a MongoDB, You can create it for free. Follow these steps_** 👇
 
 - Open <code>https://cloud.mongodb.com</code>
-- Click the <code>Sign Up</code> Button
+- Click the <code>Try MongoDB Cloud Now</code> Button
 - Now you can Fill the Form or Sign Up with Google
 - After Successfully Signed Up Type any Organization Name, Project Name and select any preferred language and click <code>Continue</code>
 - You can see a Pricing Page select <code>Free</code> and click <code>Create a Cluster</code>
