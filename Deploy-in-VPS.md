@@ -14,7 +14,7 @@
 - Now you can Fill the Form or Sign Up with Google
 - After Successfully Signed Up Type any Organization Name, Project Name and select any preferred language and click <code>Continue</code>
 - You can see a Pricing Page select <code>Free</code> and click <code>Create a Cluster</code>
-- Select AWS North Amarica or Europe server only because heroku's server are also located there and click <code>Create Cluster</code>
+- Select any datacenter's location and any cloud service provider and click <code>Create Cluster</code>
 - Now you will see a cluster is creating
 - click <code>Network Access</code> in Sidebar & click <code>Add IP Address</code>
 - Now click <code>ALLOW ACCESS FROM ANYWHERE</code> and <code>Confirm</code> that
