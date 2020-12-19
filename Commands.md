@@ -1,0 +1,23 @@
+### All Commands with all Pre Configured modules is listed here 👇
+
+
+| Command  | Usage  | Description |
+|:----:|:----:|:----:|
+| start | <code>!start</code> in Anywhere| Get some Basic Details |
+| ping | <code>!ping</code> in Anywhere| Check Server is Alive or not |
+| block | <code>!block</code> in PM| Block an User |
+| mute | <code>!mute</code>  in PM    | Mute an User |
+| unmute | <code>!unmute</code> in PM  | Unmute an User |
+| delete | Reply own message with <code>!delete</code>  | Unmute an User |
+| help | !help in Anywhere| Listing of all Commands |
+| tr | Reply a message with <code>!tr</code> or,<br>Reply a message with <code>!tr[out-lang]</code> or,<br><code>!tr [text]</code> in Anywhere or,<br><code>!tr[out-lang] [text]</code> in Anywhere| Translate a Text |
+| allow | <code>!allow</code> in PM  | Allow an user for PM |
+| nopm | <code>!nopm</code> in PM  | Disallow an allowed user for PM |
+| term | <code>!term [command]</code> in Anywhere | Execute Command in Terminal |
+| yt | Reply a YT Link with <code>!yt</code> or,<br><code>!yt [youtube-link]</code> in Anywhere| Download a Youtube Video |
+| weather | <code>!weather [place-name]</code>  in Anywhere | Get Weather of a Place |
+| carbon | Reply a message with <code>!carbon</code> or,<br><code>!carbon [text]</code> in Anywhere| Genarate Beautiful Image with Carbon |
+| jiosaavn | Reply a Jiosaavn link with <code>!jiosaavn</code> or,<br><code>!jiosaavn [link]</code> in Anywhere| Download Jiosaavn song from Link |
+| zee5 |<code>!zee5 [link]</code> in Anywhere| Stream Zee5 content from Link |
+| qr | Reply a message with <code>!qr</code> or,<br><code>!qr [text]</code> in Anywhere| Genarate QR from text |
+| directlink | Reply a Photo with <code>!directlink</code> in Anywhere| Genarate Permanent Download link of a Photo |
