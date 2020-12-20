@@ -8,7 +8,7 @@
 | block | <code>!block</code> in PM| Block an User |
 | mute | <code>!mute</code>  in PM    | Mute an User |
 | unmute | <code>!unmute</code> in PM  | Unmute an User |
-| delete | Reply own message with <code>!delete</code>  | Unmute an User |
+| delete | Reply own message with <code>!delete</code>  | Delete your own message |
 | help | !help in Anywhere| Listing of all Commands |
 | tr | Reply a message with <code>!tr</code> or,<br>Reply a message with <code>!tr[out-lang]</code> or,<br><code>!tr [text]</code> in Anywhere or,<br><code>!tr[out-lang] [text]</code> in Anywhere| Translate a Text |
 | allow | <code>!allow</code> in PM  | Allow an user for PM |
