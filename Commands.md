@@ -21,3 +21,25 @@
 | zee5 |<code>!zee5 [link]</code> in Anywhere| Stream Zee5 content from Link |
 | qr | Reply a message with <code>!qr</code> or,<br><code>!qr [text]</code> in Anywhere| Genarate QR from text |
 | directlink | Reply a Photo with <code>!directlink</code> in Anywhere| Genarate Permanent Download link of a Photo |
+
+<br>
+
+### Example Execution 👇<br>
+- <code>!allow</code>
+- <code>!nopm</code>
+- <code>!start</code>
+- <code>!mute</code>
+- <code>!ping</code>
+- <code>!qr Whatsbot is made by Tuhin</code>
+- <code>!carbon Whatsbot is made by Tuhin</code>
+- <code>!yt https://youtu.be/PMFXWV2TD-0</code>
+- <code>!help</code>
+- <code>!tr Whatsbot is made by Tuhin</code>
+- <code>!block</code>
+- <code>!unmute</code>
+- <code>!term ls</code>
+- <code>!weather Kolkata</code>
+- <code>!trbengali Whatsbot is made by Tuhin</code>
+- <code>!trhindi Whatsbot is made by Tuhin</code>
+- <code>!jiosaavn https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY</code>
+- <code>!delete</code>
