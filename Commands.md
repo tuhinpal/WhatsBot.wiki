@@ -21,6 +21,7 @@
 | zee5 |<code>!zee5 [link]</code> in Anywhere| Stream Zee5 content from Link |
 | qr | Reply a message with <code>!qr</code> or,<br><code>!qr [text]</code> in Anywhere| Genarate QR from text |
 | directlink | Reply a Photo with <code>!directlink</code> in Anywhere| Genarate Permanent Download link of a Photo |
+| ud | <code>!ud [Search-Keyword]</code> in Anywhere| Lookup on Urban Dictionary |
 
 <br>
 
@@ -43,3 +44,4 @@
 - <code>!trhindi Whatsbot is made by Tuhin</code>
 - <code>!jiosaavn https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY</code>
 - <code>!delete</code>
+- <code>!ud Tuhin</code>
