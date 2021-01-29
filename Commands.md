@@ -22,6 +22,7 @@
 | qr | Reply a message with <code>!qr</code> or,<br><code>!qr [text]</code> in Anywhere| Genarate QR from text |
 | directlink | Reply a Photo with <code>!directlink</code> in Anywhere| Genarate Permanent Download link of a Photo |
 | ud | <code>!ud [Search-Keyword]</code> in Anywhere| Lookup on Urban Dictionary |
+| sticker | Reply an image with <code>!sticker</code> in Anywhere| Create sticker from image |
 
 <br>
 
