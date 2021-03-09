@@ -41,6 +41,32 @@ docker run jeeetpaul/whatsbot-session
 ```
 - Scan QR Code with Whatsapp and copy the JSON
 
+**Method 3**
+
+- Open <code>https://web.whatsapp.com</code> (On PC) and login
+- Open Developer Tools and go to console
+- Paste this 👇
+
+```
+const WhatsBlob = document.createElement("a");
+WhatsBlob.href = URL.createObjectURL(new Blob([JSON.stringify({
+    WABrowserId: localStorage.getItem("WABrowserId"),
+    WASecretBundle: localStorage.getItem("WASecretBundle"),
+    WAToken1: localStorage.getItem("WAToken1"),
+    WAToken2: localStorage.getItem("WAToken2")
+}, null, 2)], { type: 'application/json' }));
+WhatsBlob.download = "session.json";
+document.body.appendChild(WhatsBlob);
+WhatsBlob.dispatchEvent(
+    new MouseEvent('click', {
+        bubbles: true,
+        cancelable: true,
+        view: window
+    })
+);
+```
+- A file named `session.json` will be downloaded, Open that and copy.
+
 #### **2. _Now you need a MongoDB, You can create it for free. Follow these steps_** 👇
 
 - Open <code>https://cloud.mongodb.com</code>
