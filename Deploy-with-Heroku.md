@@ -114,4 +114,4 @@ WhatsBlob.dispatchEvent(
 
 <br><br>
 
-### You will not get any error if you follow these steps correctly. However if you encountered any error you can do a message at [T Projects](http://telegram.dog/t_projects) on Telegram.
+### You will not get any error if you follow these steps correctly. However if you encountered any error you can do a message at [Whatsbot Support](http://telegram.dog/whatsbotsupport) on Telegram.
