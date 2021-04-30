@@ -22,7 +22,8 @@
 | qr | Reply a message with <code>!qr</code> or,<br><code>!qr [text]</code> in Anywhere| Genarate QR from text |
 | directlink | Reply a Photo with <code>!directlink</code> in Anywhere| Genarate Permanent Download link of a Photo |
 | ud | <code>!ud [Search-Keyword]</code> in Anywhere| Lookup on Urban Dictionary |
-| sticker | Reply an image with <code>!sticker</code> in Anywhere| Create sticker from image |
+| sticker | Reply an image with <code>!sticker</code> in Anywhere| Create sticker from image or video |
+| git | Send a message with <code>!git [Github-Url]</code> in Anywhere| Get a Github repository in zip format with it's details |
 
 <br>
 
@@ -46,3 +47,4 @@
 - <code>!jiosaavn https://www.jiosaavn.com/song/makhna/GAcfdEEJfHY</code>
 - <code>!delete</code>
 - <code>!ud Tuhin</code>
+- <code>!git https://github.com/TheWhatsBot/WhatsBot</code>
