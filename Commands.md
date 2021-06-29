@@ -25,6 +25,7 @@
 | sticker | Reply an image with <code>!sticker</code> in Anywhere| Create sticker from image or video |
 | git | Send a message with <code>!git [Github-Url]</code> in Anywhere| Get a Github repository in zip format with it's details |
 | cricket | <code>!cricket [Cribuzz-Url] [Interval-Time]m [Stop-Time]m</code> in Anywhere| Get Cricket Updates |
+| watch | <code>!watch [Content-Name] in Anywhere| Fetch minimal details about a Movie/Show along with all the official channels where it can be streamed |
 
 <br>
 
@@ -50,3 +51,4 @@
 - <code>!ud Tuhin</code>
 - <code>!git https://github.com/TheWhatsBot/WhatsBot</code>
 - <code>!cricket https://www.cricbuzz.com/xyz 2m 15m</code>
+- <code>!watch loki</code>
