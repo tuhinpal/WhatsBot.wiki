@@ -102,6 +102,7 @@ WhatsBlob.dispatchEvent(
 - <code>PMPERMIT_MUTETIME</code> - How many seconds an user get muted if he is spamming. Default is 30 Minutes (1800 Secs)
 - <code>SESSION</code> - That JSON you grabbed before by running <code>genToken.js</code>
 - <code>YT_DATA_API_KEY</code> - Youtube DATA API Key you grabbed before from GCP
+- <code>OCR_SPACE_API_KEY</code> - OCR Space API Key. You can get the API Key from [here](https://ocr.space/OCRAPI)
 
 #### **5. _It needed a Cron Job (> 30 mins) to keep the server alive. Follow these steps_** 👇
 - Open <code>https://cron-job.org</code> its free
