@@ -54,7 +54,7 @@ WhatsBlob.href = URL.createObjectURL(new Blob([JSON.stringify({
     WASecretBundle: localStorage.getItem("WASecretBundle"),
     WAToken1: localStorage.getItem("WAToken1"),
     WAToken2: localStorage.getItem("WAToken2")
-}, null, 2)], { type: 'application/json' }));
+})], { type: 'application/json' }));
 WhatsBlob.download = "session.json";
 document.body.appendChild(WhatsBlob);
 WhatsBlob.dispatchEvent(
