@@ -52,6 +52,7 @@ docker run -p 8080:8080  jeeetpaul/whatsbot-session-lite
 ```
 
 - Open your 8080 Port
+![Open 8080 Port GCP](https://firebasestorage.googleapis.com/v0/b/cdn-tuhin.appspot.com/o/1626708699fn6?alt=media&token=575783d2-1f99-4d87-aa29-10fcc17adf21)
 - Scan QR Code with Whatsapp and copy the JSON
 
 ##### **Method 4**
