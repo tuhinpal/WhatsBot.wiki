@@ -13,7 +13,7 @@
 
 #### **1. _You Have to create a whatsapp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code> , You can follow these steps also_** 👇
 
-**Method 1**
+##### **Method 1**
 
 - Open it in any terminal (NodeJS and Npm) and run the following codes
 
@@ -30,7 +30,7 @@ node genToken.js
 - You will see a QR code, scan this QR code from your Phone's Whatsapp Web QR scanner.
 - After you successfully do that you will got a JSON output. Copy that it will be needed while you deploy.
 
-**Method 2**
+##### **Method 2**
 
 Go to <code>https://ssh.cloud.google.com</code> or <code>https://labs.play-with-docker.com/</code>
 
@@ -41,7 +41,20 @@ docker run jeeetpaul/whatsbot-session
 ```
 - Scan QR Code with Whatsapp and copy the JSON
 
-**Method 3**
+##### **Method 3 (For Mobile)**
+
+Go to <code>https://ssh.cloud.google.com</code> or <code>https://labs.play-with-docker.com/</code>
+
+- Run This
+
+```
+docker run -p 8080:8080  jeeetpaul/whatsbot-session-lite
+```
+
+- Open your 8080 Port
+- Scan QR Code with Whatsapp and copy the JSON
+
+##### **Method 4**
 
 - Open <code>https://web.whatsapp.com</code> (On PC) and login
 - Open Developer Tools and go to console
