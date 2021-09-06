@@ -1,4 +1,4 @@
-## Deploy Whatsbot with heroku is very simple. It is fully comptible with Heroku
+## Deploy Whatsbot with Heroku is very simple. It is fully compatible with Heroku
 
 ### Watch this tutorial on Youtube 
 [![Watch it on Youtube](https://img.shields.io/badge/Watch%20it%20on%20youtube-red?logo=copy&style=for-the-badge "Watch it on Youtube")](https://youtu.be/PMFXWV2TD-0 "Watch it on Youtube")
@@ -11,7 +11,7 @@
 
 ### Deploy :
 
-#### **1. _You Have to create a whatsapp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code> , You can follow these steps also_** 👇
+#### **1. _You Have to create a WhatsApp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code>, You can follow these steps also_** 👇
 
 ##### **Method 1**
 
@@ -28,7 +28,7 @@ npm install
 node genToken.js
 ```
 - You will see a QR code, scan this QR code from your Phone's Whatsapp Web QR scanner.
-- After you successfully do that you will got a JSON output. Copy that it will be needed while you deploy.
+- After you successfully do that you will get a JSON output. Copy that it will be needed while you deploy.
 
 ##### **Method 2**
 
@@ -81,24 +81,24 @@ WhatsBlob.dispatchEvent(
 ```
 - A file named `session.json` will be downloaded, Open that and copy.
 
-#### **2. _Now you need a MongoDB, You can create it for free. Follow these steps_** 👇
+#### **2. _Now you need MongoDB, You can create it for free. Follow these steps_** 👇
 
 - Open <code>https://cloud.mongodb.com</code>
 - Click the <code>Try MongoDB Cloud Now</code> Button
 - Now you can Fill the Form or Sign Up with Google
 - After Successfully Signed Up Type any Organization Name, Project Name and select any preferred language and click <code>Continue</code>
 - You can see a Pricing Page select <code>Free</code> and click <code>Create a Cluster</code>
-- Select AWS North Amarica or Europe server only because heroku's server are also located there and click <code>Create Cluster</code>
+- Select AWS North America or Europe server only because Heroku's server is also located there and click <code>Create Cluster</code>
 - Now you will see a cluster is creating
 - click <code>Network Access</code> in Sidebar & click <code>Add IP Address</code>
 - Now click <code>ALLOW ACCESS FROM ANYWHERE</code> and <code>Confirm</code> that
 - click <code>Database Access</code> in Sidebar & click <code>Add New Database User</code>
-- Now in Password Authentication Method type an Username and a Password and click <code>Add User</code>
+- Now in Password Authentication Method type any Username and a Password and click <code>Add User</code>
 - click <code>Clusters</code> in Sidebar & click <code>connect</code> & Select <code>Connect your application</code>
-- Now you will see an url containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> with Your Previously chosen password (If you used any special character in password you have to url encode the password)
-- You need this MongoDB url to deploy Whatsbot
+- Now you will see an URL containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> with Your Previously chosen password (If you used any special character in password you have to url encode the password)
+- You need this MongoDB URL to deploy Whatsbot
 
-#### **3. _Now you need a Youtube Data API Key, Follow these steps_** 👇
+#### **3. _Now you need a Youtube Data API Key, follow these steps (Optional)_** 👇
 - Open <code>https://console.cloud.google.com/</code> & create a project
 - Go to <code>Apis & Services</code> and search <code>Youtube Data Api</code> you will found <code>YouTube Data API v3</code> select that and enable that
 - Now again go to <code>Apis & Services</code> click <code>Credentials</code> and click <code>CREATE CREDENTIALS</code> & select <code>API Key</code>
@@ -129,4 +129,4 @@ WhatsBlob.dispatchEvent(
 
 <br><br>
 
-### You will not get any error if you follow these steps correctly. However if you encountered any error you can do a message at [Whatsbot Support](http://telegram.dog/whatsbotsupport) on Telegram.
+### You will not get any error if you follow these steps correctly. However, if you encountered any error, you can message at [Whatsbot Support](http://telegram.dog/whatsbotsupport) on Telegram.
