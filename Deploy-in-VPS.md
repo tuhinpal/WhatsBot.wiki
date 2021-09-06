@@ -23,10 +23,10 @@
 - click <code>Network Access</code> in Sidebar & click <code>Add IP Address</code>
 - Now click <code>ALLOW ACCESS FROM ANYWHERE</code> and <code>Confirm</code> that
 - Click <code>Database Access</code> in Sidebar & click <code>Add New Database User</code>
-- Now in Password Authentication Method type an Username and a Password and click <code>Add User</code>
+- Now in Password Authentication Method type a Username and a Password and click <code>Add User</code>
 - Click <code>Clusters</code> in Sidebar & click <code>connect</code> & Select <code>Connect your application</code>
-- Now you will see an url containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> with Your Previously chosen password (If you used any special character in password you have to url encode the password)
-- You need this MongoDB url to deploy Whatsbot
+- Now you will see an URL containing <code>mongodb+srv://</code> Copy that and replace <code>< password ></code> with Your Previously chosen password (If you used any special character in password you have to url encode the password)
+- You need this MongoDB URL to deploy Whatsbot
 
 #### **2. _Now you need a Youtube Data API Key, Follow these steps_** 👇
 - Open <code>https://console.cloud.google.com/</code> & create a project
@@ -66,7 +66,7 @@ nano config.js
 // yt_data_api_key - YT Data Api key
 // default_tr_lang - Default translation language
 
-crtl + o to save
+ctrl + o to save
 ```
 
 - Start the server (Development)
@@ -81,4 +81,4 @@ forever start main.js
 
 <br><br>
 
-### You will not get any error if you follow these steps correctly. However if you encountered any error you can do a message at [Whatsbot Support](http://telegram.dog/whatsbotsupport) on Telegram.
+### You will not get any error if you follow these steps correctly. However, if you encountered any error, you can message at [Whatsbot Support](http://telegram.dog/whatsbotsupport) on Telegram.
