@@ -52,22 +52,11 @@ npm install
 ```
 - Run <code>genToken.js</code> and scan the QR using your Phone's Whatsapp Web and copy the output after a successful try
 ```
-node genToken.js
+npm run gentoken
 ```
-- A file called <code>session.json</code> will be created after you successfully authenticated 
+- After authenticated see your personal chat on WhatsApp you will see your session. 
 
-- Open <code>config.js</code> and add the values
-```
-nano config.js
-
-// pmpermit_enabled - "true" or "false"
-// mongodb_url - paste the MongoDB url
-// pmpermit_mutetime - In seconds
-// yt_data_api_key - YT Data Api key
-// default_tr_lang - Default translation language
-
-ctrl + o to save
-```
+- Rename <code>example.env</code> to <code>.env</code> and fill everything
 
 - Start the server (Development)
 ```
