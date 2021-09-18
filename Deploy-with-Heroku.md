@@ -22,7 +22,7 @@ npm install
 npm run gentoken
 ```
 - You will see a QR code, scan this QR code from your Phone's Whatsapp Web QR scanner.
-- After you successfully do that you will get a JSON output. Copy that it will be needed while you deploy.
+- After you successfully do that see your personal chat on WhatsApp you will see your session.
 
 ##### **Method 2**
 
@@ -33,7 +33,7 @@ Go to <code>https://ssh.cloud.google.com</code> or <code>https://labs.play-with-
 ```
 docker run jeeetpaul/whatsbot-session
 ```
-- Scan QR Code with Whatsapp and copy the JSON
+- Scan QR Code with Whatsapp and see your personal chat for session
 
 ##### **Method 3 (For Mobile)**
 
@@ -47,7 +47,7 @@ docker run -p 8080:8080  jeeetpaul/whatsbot-session-lite
 
 - Open your 8080 Port
 ![Open 8080 Port GCP](https://firebasestorage.googleapis.com/v0/b/cdn-tuhin.appspot.com/o/1626708699fn6?alt=media&token=575783d2-1f99-4d87-aa29-10fcc17adf21)
-- Scan QR Code with Whatsapp and copy the JSON
+- Scan QR Code with Whatsapp and see your personal chat for session
 
 ##### **Method 4**
 
