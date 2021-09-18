@@ -3,12 +3,6 @@
 ### Watch this tutorial on Youtube 
 [![Watch it on Youtube](https://img.shields.io/badge/Watch%20it%20on%20youtube-red?logo=copy&style=for-the-badge "Watch it on Youtube")](https://youtu.be/PMFXWV2TD-0 "Watch it on Youtube")
 
-### Requirements :
-- Heroku account
-- MongoDB
-- YouTube Data API Key
-- A Terminal to generate the Session (Local \ Repl)
-
 ### Deploy :
 
 #### **1. _You Have to create a WhatsApp session that Whatsbot can start. You can do it by cloning this repo and run <code>genToken.js</code>, You can follow these steps also_** 👇
@@ -25,7 +19,7 @@ cd WhatsBot
 
 npm install
 
-node genToken.js
+npm run gentoken
 ```
 - You will see a QR code, scan this QR code from your Phone's Whatsapp Web QR scanner.
 - After you successfully do that you will get a JSON output. Copy that it will be needed while you deploy.
@@ -79,7 +73,7 @@ WhatsBlob.dispatchEvent(
     })
 );
 ```
-- A file named `session.json` will be downloaded, Open that and copy.
+- After authenticated see your personal chat on WhatsApp you will see your session.
 
 #### **2. _Now you need MongoDB, You can create it for free. Follow these steps_** 👇
 
