@@ -17,7 +17,6 @@
 | yt | Reply a YT Link with <code>!yt</code> or,<br><code>!yt [youtube-link]</code> in Anywhere| Download a Youtube Video |
 | weather | <code>!weather [place-name]</code>  in Anywhere | Get Weather of a Place |
 | carbon | Reply a message with <code>!carbon</code> or,<br><code>!carbon [text]</code> in Anywhere| Genarate Beautiful Image with Carbon |
-| jiosaavn | Reply a Jiosaavn link with <code>!jiosaavn</code> or,<br><code>!jiosaavn [link]</code> in Anywhere| Download Jiosaavn song from Link |
 | zee5 |<code>!zee5 [link]</code> in Anywhere| Stream Zee5 content from Link |
 | qr | Reply a message with <code>!qr</code> or,<br><code>!qr [text]</code> in Anywhere| Genarate QR from text |
 | directlink | Reply a Photo with <code>!directlink</code> in Anywhere| Genarate Permanent Download link of a Photo |
